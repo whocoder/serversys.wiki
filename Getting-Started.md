@@ -9,7 +9,6 @@ A step-by-step guide to setting up Server-Sys.
 3. Configure your **sourcemod/configs/serversys/*** files.
 4. Modify your **sourcemod/configs/databases.cfg**:
 
-
 	````
 		"serversys"
 		{
@@ -22,6 +21,5 @@ A step-by-step guide to setting up Server-Sys.
 			//"timeout"			"0"
 		}
 	````
-
 
 5. Start the server and test everything
