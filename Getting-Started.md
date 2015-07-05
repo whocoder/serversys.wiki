@@ -2,10 +2,13 @@
 A step-by-step guide to setting up Server-Sys.
 **This guide is still not complete.**
 
+## Table of Contents
+[1. Installation](#installation)
+[2. Extras](#extras)
 
 ## Installation
 ### Step 1
-[Download](https://github.com/whocodes/serversys/archive/master.zip) the latest version of the repository, or optionally fork it. You have the option to compile it yourself, or use the pre-compiled plugin.
+[Download](https://github.com/whocodes/serversys/archive/master.zip) the latest version of the repository, or optionally fork it. You have the option to compile it yourself (with the [requirements](https://github.com/whocodes/serversys#requirements), or use the pre-compiled plugin.
 ### Step 2
 Move (extract) all the folders from the archive to your **sourcemod** folder (in **addons**).
 ### Step 3
@@ -15,21 +18,23 @@ If you chose to enable databases, import **sourcemod/configs/sql-init-scripts/in
 ### Step 5 (Optional)
 If you chose to enable databases, you need to add a key into your **sourcemod/configs/databases.cfg**:
 
-	````
-		"serversys"
-		{
-			"driver"			"mysql"
-			"host"				"localhost"
-			"database"			"sm_serversys"
-			"user"				"root"
-			"pass"				""
-			"port"				"3306"
-			//"timeout"			"0"
-		}
-	````
+````
+	"serversys"
+	{
+		"driver"			"mysql"
+		"host"				"localhost"
+		"database"			"sm_serversys"
+		"user"				"root"
+		"pass"				""
+		"port"				"3306"
+		//"timeout"			"0"
+	}
+````
 
 (Replace the values with the information used in Step 4)
 ### Step 6
 Start your server and test everything.
 
-## Modification
+## Extras
+### Custom Plugins / Modules
+Anyone can make custom plugins using the natives, forwards, and stocks provided by the files in **scripting/include**. You can also view a (not always up to date) [pawn-docgen](https://github.com/alliedmodders/pawn-docgen) API setup on my website by clicking [here](http://sys-api.whocodes.pw/).
