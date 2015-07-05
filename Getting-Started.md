@@ -3,8 +3,15 @@ A step-by-step guide to setting up Server-Sys.
 **This guide is still not complete.**
 
 ## Table of Contents
-[1. Installation](#installation)
-[2. Extras](#extras)
+1. [Installation](#installation)
+	1. Step 1
+	2. Step 2
+	3. Step 3
+	4. Step 4
+	5. Step 5
+	6. Step 6
+2. [Extras](#extras)
+	1. Custom Plugins
 
 ## Installation
 ### Step 1
