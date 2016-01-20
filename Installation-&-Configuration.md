@@ -12,6 +12,7 @@ A step-by-step guide to setting up Server-Sys.
 	6. [Step 6](#step-6)
 2. [Extras](#extras)
 	1. [Custom Plugins & Modules](#custom-plugins--modules)
+	2. [Getting Help](#getting-help)
 
 ## Installation
 ### Step 1
