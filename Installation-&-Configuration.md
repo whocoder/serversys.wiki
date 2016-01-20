@@ -1,6 +1,6 @@
 # Installation & Configuration
 A step-by-step guide to setting up Server-Sys.
-**This guide is still not complete.**
+**This guide is still not complete**, but it should get you there.
 
 ## Table of Contents
 1. [Installation](#installation)
