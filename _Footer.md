@@ -1,5 +1,5 @@
 <p align="center">
-<a href="http://whocodes.pw/">whocodes.pw</a> | <a href="http://strafeodyssey.com/">strafeodyssey.com</a>
+<a href="https://whocodes.pw/">whocodes.pw</a> | <a href="https://www.pgn.site/">pgn.site</a>
 <br />
-<a href="http://alliedmods.net/">Allied Modders</a> | <a href="http://sourcemod.net/">Source Mod</a>
+<a href="https://forums.alliedmods.net/showthread.php?t=277635">Allied Modders Thread</a>
 </p>
