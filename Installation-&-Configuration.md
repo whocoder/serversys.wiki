@@ -1,4 +1,4 @@
-# Getting Started
+# Installation & Configuration
 A step-by-step guide to setting up Server-Sys.
 **This guide is still not complete.**
 
