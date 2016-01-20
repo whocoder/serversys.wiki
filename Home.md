@@ -1,5 +1,5 @@
 # Server-Sys Wiki
-Under construction, expect the plugin to be much more stable before I explain anything else here.
+This wiki is for general Server-Sys installation, configuration and management. It is meant to ease the process of installing and using the system.
 
 ## Useful Links
-* [Getting Started](https://github.com/whocodes/serversys/wiki/Getting-Started)
+* [Installation & Configuration](https://github.com/whocodes/serversys/wiki/Installation-&-Configuration)
